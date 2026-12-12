@@ -10,3 +10,7 @@ MEJORAS:
 - Añadido el juego de jenga
 - Texturas para suelo y paredes
 - Bloques y texturas para los cubos
+
+PRACTICA 4
+-------------------------
+HAY UN DOCUMENTO LLAMADO "Practica4_DyF_MSF" QUE ES UN README PARA ESA PRÁCTICA.
