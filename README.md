@@ -10,3 +10,7 @@ MEJORAS:
 - Añadido el juego de jenga
 - Texturas para suelo y paredes
 - Bloques y texturas para los cubos
+-------------------------------------
+PRÁCTICA 4
+-----------------------------------
+HAY UN DOCUMENTO README DENTRO DE LA RAMA DE PRACTICA 4.
