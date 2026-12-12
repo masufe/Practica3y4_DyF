@@ -23,12 +23,12 @@ PRACTICA 4
 ----------------------------------
 CONTROLES
 ------------------------
-MOVIMIENTO: A W S D
-COGER/SOLTAR OBJETOS: doble click rueda ratón
-VOLAR ARRIBA: F
-VOLAR ABAJO: R
-INCLINARSE IZQ: Q
-INCLINARSE DRCH: E
+- MOVIMIENTO: A W S D
+- COGER/SOLTAR OBJETOS: doble click rueda ratón
+- VOLAR ARRIBA: F
+- VOLAR ABAJO: R
+- INCLINARSE IZQ: Q
+- INCLINARSE DRCH: E
 
 Créditos
 -----------------------
