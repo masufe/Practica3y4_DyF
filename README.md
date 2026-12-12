@@ -15,11 +15,12 @@ MEJORAS:
 
 PRACTICA 4
 -------------------------
-NOMBRE DE LA MECÁNICA: `BLOCK TOY`
-ACCIONES QUE ENSEÑA: A coger un objeto, a rotarlo y a introducirlo de una forma en específico en un agujero. En ese mismo orden.
-CÓMO SE COMUNICA SIN TEXTO: Es un cuadrado con agujeros con ciertas formas y a su lado figuras con exactamente la forma de esos agujeros, dando a entender al jugador que tiene que meter esos objetos en esas formas.
-RECOMPENSAS: La satisfacción de meter los objetos en las formas adecuadas junto con un sonido placentero.
-DURACIÓN: 5 min o menos, depende de la capacidad cognitiva de cada uno.
+- NOMBRE DE LA MECÁNICA: `BLOCK TOY`
+- ACCIONES QUE ENSEÑA: A coger un objeto, a rotarlo y a introducirlo de una forma en específico en un agujero. En ese mismo orden.
+- CÓMO SE COMUNICA SIN TEXTO: Es un cuadrado con agujeros con ciertas formas y a su lado figuras con exactamente la forma de esos agujeros, dando a entender al jugador que tiene que meter esos objetos en esas formas.
+- RECOMPENSAS: La satisfacción de meter los objetos en las formas adecuadas junto con un sonido placentero.
+- DURACIÓN: 5 min o menos, depende de la capacidad cognitiva de cada uno.
+----------------------------------
 CONTROLES
 ------------------------
 MOVIMIENTO: A W S D
