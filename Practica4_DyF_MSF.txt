@@ -1,0 +1,7 @@
+Usa los mismos atajos que la practica 3. AWSD para movimiento. Doble click a la rueda del ratón para el agarre de los objetos. 
+
+La intención del juego es que vaya cogiendo las figuras de la forma correcta y las vaya metiendo en la caja según la forma requerida. Si la forma es la misma, el objeto desaparece y suena un sonidito de avance. Si no es la misma, suena un sonido de error.
+
+Por algún motivo que no consigo comprender, sólo y únicamente funciona el objeto estrella, pero todo está bien relacionado y asociado.
+
+Los modelos y texturas los he creado yo misma en blender, he subido los archivos.
