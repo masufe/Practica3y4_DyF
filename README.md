@@ -9,7 +9,7 @@ INCLINARSE DRCH: E
 
 
 MEJORAS:
-- Añadido el juego de jenga
+- Añadido el juego de jenga: solo hay que coger los bloques intentando que no se caiga la torre. El bloque que se saque se tiene que colocar en la cima para continuar la torre.
 - Texturas para suelo y paredes
 - Bloques y texturas para los cubos
 
